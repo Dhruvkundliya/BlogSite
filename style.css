@@ -1,0 +1,38 @@
+/* 1. Reset defaults to avoid browser inconsistency */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* 2. Layout Container */
+.container {
+    display: flex;
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 20px;
+    gap: 20px; /* Space between content and sidebar */
+}
+
+.content-area {
+    flex: 3; /* Takes up 75% of the space */
+}
+
+.sidebar {
+    flex: 1; /* Takes up 25% of the space */
+    background: #f4f4f4;
+    padding: 15px;
+}
+
+/* 3. Responsive Design for Mobile */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Stacks sidebar under content on small screens */
+    }
+}
